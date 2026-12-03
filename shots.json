@@ -1,0 +1,37 @@
+{
+  "method": "Unedited Chrome renders reached only through UI actions; no demo or injected game state.",
+  "captures": [
+    {
+      "file": "2-intro.jpg",
+      "state": "Freshly loaded game; rules and start control visible.",
+      "width": 1280,
+      "height": 900,
+      "bytes": 106708,
+      "sha256": "7732df1897ee026a9cff79a813844d7fbc2d9cdf76da9aff7e7175a7a309aef3"
+    },
+    {
+      "file": "4-how-to.jpg",
+      "state": "Help opened with the question-mark button; rules, controls, scoring and twist visible.",
+      "width": 1280,
+      "height": 900,
+      "bytes": 105667,
+      "sha256": "a1af23b0bcbad2803be727800791332179b0088c59fe63447d242001669fa9c4"
+    },
+    {
+      "file": "1-play.jpg",
+      "state": "Real play: STAR → ROSE → SEED, three words woven, 183 points, saved S/E and next draw visible.",
+      "width": 1280,
+      "height": 900,
+      "bytes": 103046,
+      "sha256": "179a55a6a3c39e28c509f6ff0ff6ae2f30f9d73971ab886cfdc090bff7a51b50"
+    },
+    {
+      "file": "3-end.jpg",
+      "state": "Real completion of STAR → ROSE → SEED → SWAN → WILD; score 322, five-word chain and replay control visible.",
+      "width": 1280,
+      "height": 900,
+      "bytes": 69696,
+      "sha256": "857d23055bff49a113946069d82407fb45ea7d26534da02debaf4a77d1a234d1"
+    }
+  ]
+}

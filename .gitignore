@@ -1,0 +1,8 @@
+*-kit/
+run*.log
+node_modules/
+.local-output/
+test-results/
+transcripts*
+*.tar.gz
+.DS_Store
